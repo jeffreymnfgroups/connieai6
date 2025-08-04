@@ -13,7 +13,13 @@ CoNNIE AI: Transform your meetings into clear, actionable insights—so you neve
 export const AppMetaData: Metadata = {
   applicationName: AppName,
   authors: [{ name: 'Hiro', url: 'https://bit.ly/m/laciferin' }],
-  keywords: ['CoNNIE AI', 'Meeting Intelligence', 'AI Meeting Transcription', 'Sales Call Analysis', 'Meeting Automation'],
+  keywords: [
+    'CoNNIE AI',
+    'Meeting Intelligence',
+    'AI Meeting Transcription',
+    'Sales Call Analysis',
+    'Meeting Automation',
+  ],
   title: AppName,
   description: AppDescription,
   icons: [

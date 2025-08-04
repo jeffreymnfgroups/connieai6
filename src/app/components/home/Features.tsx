@@ -160,7 +160,8 @@ const Features = () => {
               </h2>
 
               <p className="font-archivo  text-lg md:text-xl md:text-left">
-                Auto-processes every sales call, onboarding training, team meeting, or implementation call
+                Auto-processes every sales call, onboarding training, team meeting, or
+                implementation call
               </p>
               <ul className="font-archivo leading-loose text-sm font-normal mt-6 list-disc pl-6">
                 <li>Real-time transcript capture and AI-driven content analysis</li>
@@ -171,7 +172,8 @@ const Features = () => {
 
             <motion.div
               animate={bot1}
-              className="w-full md:w-[50%] hidden md:flex justify-center">
+              className="w-full md:w-[50%] hidden md:flex justify-center"
+            >
               <Image
                 src="/bot1.png"
                 alt="decenter image"
@@ -230,7 +232,8 @@ const Features = () => {
           <div className="h-[100%] flex flex-col md:flex-row items-center  ">
             <motion.div
               animate={bot3}
-              className="w-full md:w-[50%] flex justify-center md:hidden">
+              className="w-full md:w-[50%] flex justify-center md:hidden"
+            >
               <Image
                 src="/bot3.png"
                 alt="decenter image"
@@ -243,26 +246,27 @@ const Features = () => {
               />
             </motion.div>
             <div className="w-full md:w-[50%] ">
-                              <h2
-                  ref={vRef3}
+              <h2
+                ref={vRef3}
+                className="font-logirentBold  text-xl md:text-left nd:text-3xl leading-loose"
+              >
+                Executes Next Steps Instantly
+              </h2>
 
-                  className="font-logirentBold  text-xl md:text-left nd:text-3xl leading-loose">
-
-                  Executes Next Steps Instantly
-                </h2>
-
-                <p className="font-archivo  text-lg  md:text-xl md:text-left">
-                  Project updates, onboarding actions, sales follow-ups automatically assigned
-                </p>
-                <ul className="font-archivo leading-loose text-sm font-normal mt-6 list-disc pl-6">
-                  <li>Task creation in project management tools</li>
-                  <li>Automated follow-up scheduling and reminders</li>
-                  <li>Smart action item extraction and assignment</li>
-                </ul>
+              <p className="font-archivo  text-lg  md:text-xl md:text-left">
+                Project updates, onboarding actions, sales follow-ups automatically
+                assigned
+              </p>
+              <ul className="font-archivo leading-loose text-sm font-normal mt-6 list-disc pl-6">
+                <li>Task creation in project management tools</li>
+                <li>Automated follow-up scheduling and reminders</li>
+                <li>Smart action item extraction and assignment</li>
+              </ul>
             </div>
             <motion.div
               animate={bot3}
-              className="w-full md:w-[50%] hidden md:flex justify-center ">
+              className="w-full md:w-[50%] hidden md:flex justify-center "
+            >
               <Image
                 src="/bot3.png"
                 alt="decenter image"
@@ -301,22 +305,21 @@ const Features = () => {
               />
             </motion.div>
             <div className="w-full md:w-[50%]  ">
-                              <h2
-                  ref={vRef4}
+              <h2
+                ref={vRef4}
+                className="font-logirentBold  text-xl md:text-3xl md:text-left leading-loose"
+              >
+                Custom Follow-Ups & Personalization
+              </h2>
 
-                  className="font-logirentBold  text-xl md:text-3xl md:text-left leading-loose">
-
-                  Custom Follow-Ups & Personalization
-                </h2>
-
-                <p className="font-archivo  text-lg md:text-xl md:text-left ">
-                  AI tailors follow-ups based on conversation's key pain points
-                </p>
-                <ul className="font-archivo leading-loose text-sm font-normal mt-6 list-disc pl-6">
-                  <li>Contextual messaging that adapts to discussion context</li>
-                  <li>Personalized tone and style matching</li>
-                  <li>Smart timing and frequency optimization</li>
-                </ul>
+              <p className="font-archivo  text-lg md:text-xl md:text-left ">
+                AI tailors follow-ups based on conversation's key pain points
+              </p>
+              <ul className="font-archivo leading-loose text-sm font-normal mt-6 list-disc pl-6">
+                <li>Contextual messaging that adapts to discussion context</li>
+                <li>Personalized tone and style matching</li>
+                <li>Smart timing and frequency optimization</li>
+              </ul>
             </div>
           </div>
         </div>

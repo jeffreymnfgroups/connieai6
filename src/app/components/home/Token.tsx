@@ -11,22 +11,24 @@ const Token = () => {
       </div>
       <div className="w-[80%]  h-[10%] m-auto flex flex-col md:flex-row justify-between items-center">
         <div className="w-fit text-primary_1">
-
-          <h2 className="font-logirentBold text-2xl md:text-3xl lg:text-4xl leading-loose">Seamless Integrations</h2>
-
+          <h2 className="font-logirentBold text-2xl md:text-3xl lg:text-4xl leading-loose">
+            Seamless Integrations
+          </h2>
 
           <div className="mt-12 md:mt-20 font-archivo text-base md:text-lg">
             <div className="py-2 pb-11 relative border-l  border-primary_8 ml-2   px-6">
               <div className="absolute -top-7 -left-3 p-1 border border-primary_8 rounded-full bg-primary_13 ">
                 <div className="rounded-full p-2 bg-primary_1"></div>
               </div>
-              Connect with Zoom, Microsoft Teams, and other meeting platforms automatically.
+              Connect with Zoom, Microsoft Teams, and other meeting platforms
+              automatically.
             </div>
             <div className="py-2 pb-11 relative border-l  border-primary_8 ml-2   px-6">
               <div className="absolute -top-7 -left-3 p-1 border border-primary_8 rounded-full bg-primary_13 ">
                 <div className="rounded-full p-2 bg-primary_1"></div>
               </div>
-              Sync with Airtable, Salesforce, and popular CRM systems for seamless data flow.
+              Sync with Airtable, Salesforce, and popular CRM systems for seamless data
+              flow.
             </div>
             <div className="py-2 pb-11 relative border-l  border-primary_8 ml-2   px-6">
               <div className="absolute -top-7 -left-3 p-1 border border-primary_8 rounded-full bg-primary_13 ">
