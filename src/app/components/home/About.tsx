@@ -96,7 +96,8 @@ const About = () => {
 
             <ul className="font-archivo text-xs md:text-sm font-normal mt-4 md:mt-6 list-disc pl-6">
               <li>
-                This isn&apos;t just meeting transcription—it&apos;s complete execution automation
+                This isn&apos;t just meeting transcription—it&apos;s complete execution
+                automation
               </li>
               <li>AI captures, analyzes, and executes next steps automatically</li>
               <li>Seamless CRM integration and personalized follow-ups</li>
