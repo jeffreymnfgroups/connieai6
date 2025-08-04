@@ -58,7 +58,7 @@ const About = () => {
         },
       })
     }
-  }, [inView])
+  }, [inView, star, globe])
 
   return (
     <motion.div
@@ -92,7 +92,7 @@ const About = () => {
             <h3 className="font-logirentBold text-lg md:text-2xl lg:text-3xl">End-to-End Meeting Intelligence & Automation</h3>
 
             <ul className="font-archivo text-xs md:text-sm font-normal mt-4 md:mt-6 list-disc pl-6">
-              <li>This isn't just meeting transcription—it's complete execution automation</li>
+              <li>This isn&apos;t just meeting transcription—it&apos;s complete execution automation</li>
               <li>AI captures, analyzes, and executes next steps automatically</li>
               <li>Seamless CRM integration and personalized follow-ups</li>
             </ul>

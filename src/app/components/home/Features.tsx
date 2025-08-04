@@ -310,7 +310,7 @@ const Features = () => {
                 </h2>
 
                 <p className="font-archivo  text-lg md:text-xl md:text-left ">
-                  AI tailors follow-ups based on conversation's key pain points
+                  AI tailors follow-ups based on conversation&apos;s key pain points
                 </p>
                 <ul className="font-archivo leading-loose text-sm font-normal mt-6 list-disc pl-6">
                   <li>Contextual messaging that adapts to discussion context</li>
